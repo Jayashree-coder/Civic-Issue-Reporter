@@ -1,0 +1,132 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #F1F5F9;
+  margin: 0;
+}
+
+ h1{
+  background-color: chocolate;
+}
+
+.title {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.role-switch {
+  text-align: center;
+  margin: 15px;
+}
+
+.role-switch button {
+  padding: 8px 16px;
+  margin: 0 5px;
+}
+
+.form {
+  max-width: 450px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #4F46E5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.section-title {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.issues-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.issue-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(79,70,229,0.15);
+}
+
+.issue-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  background: #DBEAFE;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.appreciation {
+  color: green;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background-color: #EF4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #DC2626;
+}
+
+
+.login-box {
+  max-width: 300px;
+  margin: 80px auto;
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.login-box button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.appreciation {
+  background: #DCFCE7;
+  padding: 8px;
+  border-radius: 6px;
+  margin-top: 8px;
+  font-weight: 500;
+  color: #166534;
+}

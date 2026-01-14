@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Civic Issue Reporting System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginBox" class="login-box">
+    <h1>GOVERNMENT OF INDIA</h2>
+    <h1>Civic issue reporting system</h2>
+  <h2>Select Role</h2>
+  <button onclick="login('citizen')">Login as Citizen</button>
+  <button onclick="login('admin')">Login as Admin</button>
+</div>
+    
+ <div id="app" style="display:none">
+  <!-- ROLE SWITCH -->
+  <div class="role-switch">
+    <button onclick="showCitizen()">Citizen</button>
+    <button onclick="showAdmin()">Admin</button>
+     <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- CITIZEN SECTION -->
+  <section id="citizenSection">
+    <h1 class="title">Civic Issue Reporting System</h1>
+
+    <form id="issueForm" class="form">
+      <label>Issue Type</label>
+      <select id="issueType" required>
+        <option value="">Select</option>
+        <option>Pothole</option>
+        <option>Garbage</option>
+        <option>Street Light</option>
+        <option>Water Leakage</option>
+      </select>
+
+      <label>Description</label>
+      <textarea id="description" required></textarea>
+
+      <label>Location</label>
+      <input type="text" id="location" required>
+
+      <label>Upload Image</label>
+      <input type="file" id="image" accept="image/*" required>
+
+      <button type="submit">Report Issue</button>
+    </form>
+
+    <h2 class="section-title">Reported Issues</h2>
+    <div id="issuesContainer" class="issues-container"></div>
+  </section>
+
+  <!-- ADMIN SECTION -->
+  <section id="adminSection" style="display:none">
+    <h1 class="title">Admin Dashboard</h1>
+    <div id="adminIssues" class="issues-container"></div>
+    <textarea class="appreciation-box" data-index="${index}">
+${issue.appreciation || ""}
+</textarea>
+
+
+  </section>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
