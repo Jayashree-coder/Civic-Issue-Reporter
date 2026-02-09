@@ -41,6 +41,8 @@ function showAdmin() {
   loadAdminIssues();
 }
 
+/*  This function handles civic issue submission */
+
 /* ---------- SUBMIT ISSUE ---------- */
 form.addEventListener("submit", function (e) {
   e.preventDefault();
