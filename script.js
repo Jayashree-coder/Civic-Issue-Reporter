@@ -2,7 +2,7 @@ alert("JS connected");
 
 const form = document.getElementById("issueForm");
 const issuesContainer = document.getElementById("issuesContainer");
-/*page loading*/
+
 /* ---------- PAGE LOAD ---------- */
 window.onload = function () {
   const role = localStorage.getItem("role");
@@ -40,6 +40,8 @@ function showAdmin() {
   adminSection.style.display = "block";
   loadAdminIssues();
 }
+
+/*  This function handles civic issue submission */
 
 /* ---------- SUBMIT ISSUE ---------- */
 form.addEventListener("submit", function (e) {
